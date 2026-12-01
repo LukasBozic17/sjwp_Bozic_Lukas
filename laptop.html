@@ -1,67 +1,82 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Laptop</title>
-  <style>
-    body {
-      background-color: whitesmoke;
-      font-family: Arial, sans-serif;
-    }
+  <head>
+    <meta charset="UTF-8" />
+    <title>Laptop</title>
+    <style>
+      body {
+        background-color: whitesmoke;
+        font-family: Arial, sans-serif;
+      }
 
-    .kartica {
-      width: 600px;
-      margin: 50px;
-      padding: 25px;
-      background-color: white;
-      border-radius: 15px;
-      box-shadow: 0px 5px 15px black;
-      
-    }
+      .kartica {
+        width: 550px;
+        margin: 50px;
+        padding-left: 0px;
+        padding-top: 10px;
+        padding-bottom: 20px;
+        height: 200px;
+        background-color: white;
+        border-radius: 15px;
+        box-shadow: black;
+        position: relative;
+        left: 540px;
+        top: 220px;
+      }
 
-    img {
-      width: 200px;
-      border-radius: 10px;
-      
-    }
+      img {
+        width: 300px;
+        border-radius: 10px;
+        position: absolute;
+        height: auto;
+      }
 
-    h1 {
-      font-size: 24px;
-      font-weight: bold;
-      margin-bottom: 10px;
-    }
+      h1 {
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        position: absolute;
+      }
 
-    p {
-      font-size: 16px;
-      margin-bottom:15px;
-    }
+      p {
+        font-size: 16px;
+        margin-bottom: 15px;
+        position: absolute;
+      }
 
-    .cijena {
-      font-size: 30px;
-      font-weight: bold;
-      color: rgb(0, 12, 139);
-      margin-bottom:15px;
-    }
+      .cijena {
+        position: absolute;
+        font-size: 30px;
+        font-weight: bold;
+        color: rgb(23, 106, 216);
+        margin-bottom: 15px;
+      }
 
-    a {
-      padding: 10px 20px;
-      background-color: rgb(0, 12, 139);
-      color: white;
-      border-radius: 5px;
-    }
-  </style>
-</head>
-<body>
-
-  <div class="kartica">
-    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400" alt="laptop">
-    <div>
-      <h1>Prijenosno računalo</h1>
-      <p>Moćan i pouzdan laptop za posao, školu i zabavu. <br> Idealan izbor za sve koji žele performanse i mobilnost.</p>
-      <div class="cijena">699 €</div>
-      <a href="">Saznaj više</a>
+      a {
+        position: absolute;
+        padding: 10px 20px;
+        background-color: rgb(23, 106, 216);
+        color: white;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="kartica">
+      <img src="laptop.jpg" alt="laptop" style="top: 50px" />
+      <div>
+        <h1 style="left: 270px">Prijenosno računalo</h1>
+        <p style="left: 270px; top: 60px">
+          Moćan i pouzdan laptop za posao, školu i zabavu. Idealan izbor za sve
+          koji žele performanse i mobilnost.
+        </p>
+        <div class="cijena" style="left: 270px; top: 135px">699 €</div>
+        <a
+          href="https://www.bigbang.hr/laptop-asus-vivobook-16-x1607ca-mb192w-40-6-cm-1-p-5000301990/"
+          style="left: 270px; top: 175px"
+          >Saznaj više</a
+        >
+      </div>
     </div>
-  </div>
-
-</body>
+  </body>
 </html>
