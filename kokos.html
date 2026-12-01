@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kokoš</title>
+  <style>
+    .okvir {
+      position: relative;
+      width: 400px;
+      height: 300px;
+      background-color: #282828;
+    }
+
+    .glava {
+      position: absolute;
+      top: 100px;
+      left: 150px;
+      width: 110px;
+      height: 110px;
+      background-color: #FFFFFF;
+      border-radius: 20px;
+      z-index: 2;
+    }
+
+    .oko {
+      position: absolute;
+      top: 125px;
+      left: 230px;
+      width: 12px;
+      height: 25px;
+      background-color: #282828;
+      border-radius: 50%;
+      z-index: 3;
+    }
+
+    .kljun {
+      position: absolute;
+      top: 125px;
+      left: 260px;
+      width: 30px;
+      height: 60px;
+      background-color: #F2A73B;
+      clip-path: polygon(0% 0%, 100% 50%, 0% 100%);
+      z-index: 3;
+    }
+
+    .krug1 {
+      position: absolute;
+      top: 95px;
+      left: 170px;
+      width: 10px;
+      height: 10px;
+      background-color: #EA3323;
+      border-radius: 50%;
+      z-index: 1;
+    }
+
+    .krug2 {
+      position: absolute;
+      top: 90px;
+      left: 190px;
+      width: 20px;
+      height: 20px;
+      background-color: #EA3323;
+      border-radius: 50%;
+      z-index: 1;
+    }
+
+    .krug3 {
+      position: absolute;
+      top: 88px;
+      left: 215px;
+      width: 30px;
+      height: 35px;
+      background-color: #EA3323;
+      border-radius: 50%;
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="okvir">
+    <div class="krug1"></div>
+    <div class="krug2"></div>
+    <div class="krug3"></div>
+    <div class="glava"></div>
+    <div class="oko"></div>
+    <div class="kljun"></div>
+  </div>
+
+</body>
+</html>
