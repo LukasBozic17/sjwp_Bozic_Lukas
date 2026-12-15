@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <style>
+      .kartica {
+        position: relative;
+        width: 400px;
+        height: 300px;
+        background-color: #ebf6f0;
+        border: 3px solid black;
+      }
+      .pravi {
+        position: absolute;
+        height: 100px;
+        top: 105px;
+        width: 400px;
+        background-color: #4a9a86;
+      }
+
+      .trokut1 {
+        width: 0;
+        height: 0;
+        position: absolute;
+        border-left: 140px solid #4a9a86;
+        border-top: 160px solid transparent;
+        border-bottom: 140px solid transparent;
+      }
+      .trokut2 {
+        width: 0;
+        height: 0;
+        position: absolute;
+        border-right: 140px solid #4a9a86;
+        border-top: 160px solid transparent;
+        border-bottom: 140px solid transparent;
+        border-left: 260px solid transparent;
+      }
+      .krug {
+        position: absolute;
+        background-color: #4a9a86;
+        border-radius: 50%;
+        width: 170px;
+        height: 170px;
+        left: 120px;
+        top: 70px;
+      }
+      img {
+        position: absolute;
+        left: 420px;
+        top: 10px;
+      }
+    </style>
+    <div class="kartica">
+      <div class="pravi"></div>
+      <div class="krug"></div>
+      <div class="trokut1"></div>
+      <div class="trokut2"></div>
+    </div>
+    <img src="proba.png" alt="test" />
+  </body>
+</html>
